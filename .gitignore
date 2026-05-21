@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Local runtime config with machine-specific credentials/secrets
+config.json
+
+# Logs
+*.log
+npm-debug.log*
+
